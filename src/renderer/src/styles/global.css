@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+@import './fonts.css';
+@import './tailwindTheme.css';
+@import './scrollbar.css';
+
+img {
+  @apply pointer-events-none;
+}
+
+.draggable-bar-cm {
+  -webkit-app-region: drag;
+}
+
+.draggable-bar-cm button {
+  -webkit-app-region: no-drag;
+}

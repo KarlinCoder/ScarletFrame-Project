@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Activar Stereo Mix en Windows | Ayuda</title>
+    <style>
+      :root {
+        --primary: #4361ee;
+        --secondary: #3f37c9;
+        --light: #f8f9fa;
+        --dark: #121212;
+        --dark-secondary: #1e1e1e;
+        --text: #e0e0e0;
+        --text-secondary: #b0b0b0;
+        --success: #4cc9f0;
+      }
+
+      body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color: var(--text);
+        background-color: var(--dark);
+        margin: 0;
+        padding: 0;
+      }
+
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+
+      header {
+        background-color: var(--primary);
+        color: white;
+        padding: 20px 0;
+        text-align: center;
+        border-radius: 8px 8px 0 0;
+        margin-bottom: 30px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 28px;
+      }
+
+      .card {
+        background-color: var(--dark-secondary);
+        border-radius: 8px;
+        padding: 25px;
+        margin-bottom: 20px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        border: 1px solid #333;
+      }
+
+      .step {
+        display: flex;
+        margin-bottom: 20px;
+        align-items: flex-start;
+      }
+
+      .step-number {
+        background-color: var(--primary);
+        color: white;
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 15px;
+        flex-shrink: 0;
+        font-weight: bold;
+      }
+
+      .step-content {
+        flex-grow: 1;
+      }
+
+      .note {
+        background-color: #1a3a4a;
+        border-left: 4px solid var(--success);
+        padding: 15px;
+        margin: 20px 0;
+        border-radius: 0 4px 4px 0;
+        color: var(--text);
+      }
+
+      .warning {
+        background-color: #3a2e0f;
+        border-left: 4px solid #ffc107;
+        padding: 15px;
+        margin: 20px 0;
+        border-radius: 0 4px 4px 0;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 4px;
+        margin: 10px 0;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        border: 1px solid #444;
+      }
+
+      footer {
+        text-align: center;
+        margin-top: 30px;
+        color: var(--text-secondary);
+        font-size: 14px;
+      }
+
+      .btn {
+        display: inline-block;
+        background-color: var(--primary);
+        color: white;
+        padding: 10px 20px;
+        text-decoration: none;
+        border-radius: 4px;
+        transition: background-color 0.3s;
+        font-weight: 500;
+      }
+
+      .btn:hover {
+        background-color: var(--secondary);
+      }
+
+      a {
+        color: var(--success);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      ul {
+        padding-left: 20px;
+      }
+
+      li {
+        margin-bottom: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <h2>¿Qué es Stereo Mix y es seguro activarlo?</h2>
+        <p>
+          Stereo Mix (o Mezcla Estéreo) es un dispositivo de entrada de audio que permite grabar el
+          sonido que reproduce tu computadora. Es completamente seguro activarlo y no causa ningún
+          daño a tu sistema.
+        </p>
+
+        <div class="note">
+          <strong>Beneficios de Stereo Mix:</strong><br />
+          - Permite grabar audio de aplicaciones, juegos y navegador<br />
+          - No afecta el rendimiento del sistema<br />
+          - Es una función nativa de Windows (cuando está disponible)<br />
+          - No modifica archivos del sistema al activarse
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Pasos para activar Stereo Mix</h2>
+
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3>Abrir Configuración de Sonido</h3>
+            <p>
+              Haz clic derecho en el icono de sonido en la bandeja del sistema (esquina inferior
+              derecha) y selecciona <strong>"Abrir configuración de sonido"</strong>.
+            </p>
+            <p>
+              Alternativamente, presiona <strong>Windows + I</strong> y ve a
+              <strong>Sistema > Sonido</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3>Panel de Control de Sonido</h3>
+            <p>
+              En la parte derecha de la ventana, haz clic en
+              <strong>"Panel de control de sonido"</strong> (bajo "Configuración relacionada"). Esto
+              abrirá el panel clásico de sonido de Windows.
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3>Mostrar dispositivos ocultos</h3>
+            <p>
+              En la pestaña <strong>"Grabación"</strong>, haz clic derecho en cualquier espacio
+              vacío y activa las opciones <strong>"Mostrar dispositivos deshabilitados"</strong> y
+              <strong>"Mostrar dispositivos desconectados"</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h3>Habilitar Stereo Mix</h3>
+            <p>
+              Si está disponible, verás <strong>"Stereo Mix"</strong> o
+              <strong>"Mezcla Estéreo"</strong>. Haz clic derecho sobre él y selecciona
+              <strong>"Habilitar"</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="warning">
+          <strong>Nota importante:</strong> Algunas tarjetas de sonido no muestran Stereo Mix por
+          defecto. Si no aparece, prueba a actualizar los controladores de audio o visita el sitio
+          web del fabricante de tu tarjeta de sonido.
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Soluciones si Stereo Mix no aparece</h2>
+        <p>Si no encuentras la opción Stereo Mix después de seguir estos pasos:</p>
+        <ul>
+          <li>
+            <strong>Actualiza controladores de audio:</strong> Ve al Administrador de dispositivos,
+            busca "Controladores de sonido" y actualízalos
+          </li>
+          <li>
+            <strong>Instala controladores específicos:</strong> Descarga los controladores oficiales
+            de Realtek, Conexant u otros según tu hardware
+          </li>
+          <li>
+            <strong>Alternativas software:</strong> Programas como
+            <a href="https://vb-audio.com/Cable/" target="_blank">VB-Cable</a> pueden simular esta
+            función
+          </li>
+          <li>
+            <strong>Verifica compatibilidad:</strong> Algunas laptops con audio HD no incluyen
+            Stereo Mix por limitaciones del fabricante
+          </li>
+        </ul>
+
+        <div class="note">
+          <strong>¿Por qué no es peligroso activar Stereo Mix?</strong><br />
+          - Solo habilita una función de grabación existente en tu hardware<br />
+          - No instala software adicional<br />
+          - No consume recursos adicionales cuando no se usa<br />
+          - Puedes desactivarlo en cualquier momento sin consecuencias
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="container">
+        <p>© 2023 Ayuda para activar Stereo Mix | Compatible con Windows 10 y 11</p>
+      </div>
+    </footer>
+  </body>
+</html>

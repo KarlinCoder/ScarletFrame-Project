@@ -1,0 +1,52 @@
+@theme {
+  --animate-modal-show: modal-show 0.1s ease both;
+  --animate-modal-hide: modal-hide 0.1s ease both;
+  --animate-modal-show: modal-window-show 0.1s ease both;
+  --animate-modal-hide: modal-window-hide 0.1s ease both;
+
+  @keyframes modal-show {
+    0% {
+      backdrop-filter: blur(0px);
+      background-color: #0000;
+    }
+    100% {
+      backdrop-filter: blur(3px);
+      background-color: #0005;
+    }
+  }
+
+  @keyframes modal-hide {
+    0% {
+      backdrop-filter: blur(3px);
+      background-color: #0005;
+    }
+    100% {
+      backdrop-filter: blur(0px);
+      background-color: #0000;
+      display: none;
+    }
+  }
+
+  @keyframes modal-window-show {
+    0% {
+      backdrop-filter: blur(0px);
+      background-color: #0000;
+    }
+    100% {
+      backdrop-filter: blur(3px);
+      background-color: #0008;
+    }
+  }
+
+  @keyframes modal-window-hide {
+    0% {
+      backdrop-filter: blur(3px);
+      background-color: #0008;
+    }
+    100% {
+      backdrop-filter: blur(0px);
+      background-color: #0000;
+      display: none;
+    }
+  }
+}
